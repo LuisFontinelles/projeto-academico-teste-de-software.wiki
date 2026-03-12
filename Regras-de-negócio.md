@@ -1,10 +1,5 @@
 # Regras de Negócio
 
-**Universidade:** Universidade Católica de Brasília (UCB)  
-**Curso:** Bacharelado em Engenharia de Software  
-**Disciplina:** Teste de Software  
-**Professor:** Zoé Magalhães  
-
 As regras de negócio do **CareSenior** orientam o funcionamento do sistema com foco no acompanhamento compartilhado da administração de medicamentos de idosos.
 
 ## Premissas
