@@ -1,10 +1,5 @@
 # Requisitos Funcionais
 
-**Universidade:** Universidade Católica de Brasília (UCB)  
-**Curso:** Bacharelado em Engenharia de Software  
-**Disciplina:** Teste de Software  
-**Professor:** Zoé Magalhães  
-
 Os requisitos funcionais abaixo descrevem os comportamentos que o sistema **CareSenior** deve apresentar para atender às regras de negócio e às histórias de usuário levantadas.
 
 ## Prioridade Alta
