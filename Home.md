@@ -1,10 +1,5 @@
 # CareSenior
 
-**Universidade:** Universidade Católica de Brasília (UCB)  
-**Curso:** Bacharelado em Engenharia de Software  
-**Disciplina:** Teste de Software  
-**Professor:** Zoé Magalhães  
-
 O **CareSenior** é um projeto acadêmico desenvolvido na disciplina de **Teste de Software**, com foco em uma solução simples para o cuidado familiar compartilhado da saúde de idosos. O sistema foi pensado para apoiar o acompanhamento da **administração de medicamentos**, permitindo que familiares e cuidadores compartilhem informações de forma mais organizada.
 
 A proposta do projeto segue a orientação da disciplina de desenvolver um sistema que faça **uma única coisa muito bem feita**, facilitando o levantamento de regras de negócio, histórias de usuário, requisitos e critérios de aceitação.
