@@ -1,10 +1,5 @@
 # Plano de Qualidade
 
-**Universidade:** Universidade Católica de Brasília (UCB)  
-**Curso:** Bacharelado em Engenharia de Software  
-**Disciplina:** Teste de Software  
-**Professor:** Zoé Magalhães  
-
 O presente plano de qualidade do projeto **CareSenior** tem como objetivo definir quais atributos de qualidade são mais relevantes para a solução proposta, quais metas devem ser atingidas e como essas metas serão avaliadas ao longo do desenvolvimento. Como base, utiliza-se o modelo de qualidade da **ISO 25010**, considerando os atributos mais adequados ao escopo do sistema.
 
 O **CareSenior** é um sistema voltado ao acompanhamento compartilhado da administração de medicamentos de idosos, permitindo que familiares e cuidadores visualizem medicamentos cadastrados, registrem doses administradas, identifiquem pendências e consultem históricos. Por se tratar de um sistema relacionado à rotina de cuidado, a qualidade do software é essencial para garantir funcionamento correto, estabilidade e facilidade de uso.
