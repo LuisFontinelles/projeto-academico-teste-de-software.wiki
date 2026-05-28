@@ -1,78 +1,92 @@
-# Documentação da API — Cadastro de Medicamento
+# Teste de API 1 — Modelagem
 
 ## Endpoint
 
 `POST /medicamentos`
 
-## Descrição
+## Técnica Aplicada: Particionamento de Equivalência
 
-Responsável pelo cadastro de novos medicamentos associados ao idoso, incluindo nome, dosagem e horário de administração.
+O endpoint recebe os campos `nome`, `dosagem` e `horario`. Para cada campo, foram identificadas partições válidas e inválidas.
 
-## Requisição
+---
 
-### Headers
+### Partições de Equivalência — Campo: `nome`
 
-| Key | Value |
-|-----|-------|
-| Content-Type | application/json |
+| Índice | Partição | Descrição | Resultado Esperado |
+|--------|----------|-----------|-------------------|
+| P1 | Válido | Nome preenchido com 1 a 100 caracteres | Medicamento cadastrado com sucesso |
+| P2 | Inválido — vazio | Campo `nome` vazio ou ausente | Nome do medicamento é obrigatório |
+| P3 | Inválido — muito longo | Nome com mais de 100 caracteres | Nome do medicamento deve ter no máximo 100 caracteres |
 
-### Body
+### Partições de Equivalência — Campo: `dosagem`
 
-```json
-{
-  "nome": "string",
-  "dosagem": "string",
-  "horario": "HH:MM"
-}
-```
+| Índice | Partição | Descrição | Resultado Esperado |
+|--------|----------|-----------|-------------------|
+| P4 | Válido | Dosagem preenchida (qualquer string não vazia) | Medicamento cadastrado com sucesso |
+| P5 | Inválido — vazio | Campo `dosagem` vazio ou ausente | Dosagem é obrigatória |
 
-## Respostas
+### Partições de Equivalência — Campo: `horario`
 
-### 201 — Medicamento cadastrado com sucesso
+| Índice | Partição | Descrição | Resultado Esperado |
+|--------|----------|-----------|-------------------|
+| P6 | Válido | Horário no formato HH:MM com valores entre 00:00 e 23:59 | Medicamento cadastrado com sucesso |
+| P7 | Inválido — formato errado | Horário fora do padrão HH:MM | Horário inválido. Use o formato HH:MM |
+| P8 | Inválido — valores impossíveis | Horário com horas > 23 ou minutos > 59 | Horário inválido. Use o formato HH:MM |
 
-```json
-{
-  "status": "sucesso",
-  "mensagem": "Medicamento cadastrado com sucesso",
-  "dados": {
-    "id": 1,
-    "nome": "Losartana",
-    "dosagem": "50mg",
-    "horario": "08:00",
-    "criadoEm": "2026-05-28T17:00:00.000Z"
-  }
-}
-```
+---
 
-### 400 — Nome inválido
+## Casos de Teste
+
+### CT01 — Cadastro válido (P1 + P4 + P6)
 
 ```json
 {
-  "status": "erro",
-  "mensagem": "Nome do medicamento é obrigatório",
-  "codigoErro": "NOME_INVALIDO",
-  "timestamp": "2026-05-28T17:00:00.000Z"
+  "nome": "Losartana",
+  "dosagem": "50mg",
+  "horario": "08:00"
 }
 ```
 
-### 400 — Dosagem inválida
+**Resultado esperado:** `201 — Medicamento cadastrado com sucesso`
+
+---
+
+### CT02 — Nome ausente (P2)
 
 ```json
 {
-  "status": "erro",
-  "mensagem": "Dosagem é obrigatória",
-  "codigoErro": "DOSAGEM_INVALIDA",
-  "timestamp": "2026-05-28T17:00:00.000Z"
+  "nome": "",
+  "dosagem": "50mg",
+  "horario": "08:00"
 }
 ```
 
-### 400 — Horário inválido
+**Resultado esperado:** `400 — Nome do medicamento é obrigatório`
+
+---
+
+### CT03 — Horário inválido — valores impossíveis (P8)
 
 ```json
 {
-  "status": "erro",
-  "mensagem": "Horário inválido. Use o formato HH:MM",
-  "codigoErro": "HORARIO_INVALIDO",
-  "timestamp": "2026-05-28T17:00:00.000Z"
+  "nome": "Atenolol",
+  "dosagem": "25mg",
+  "horario": "25:99"
 }
 ```
+
+**Resultado esperado:** `400 — Horário inválido. Use o formato HH:MM`
+
+---
+
+### CT04 — Dosagem ausente (P5)
+
+```json
+{
+  "nome": "Atenolol",
+  "dosagem": "",
+  "horario": "08:00"
+}
+```
+
+**Resultado esperado:** `400 — Dosagem é obrigatória`
