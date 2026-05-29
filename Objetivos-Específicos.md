@@ -1,6 +1,6 @@
 # Objetivos Específicos
 
-Os objetivos específicos do **CareSenior** detalham os resultados esperados para que o sistema atenda ao objetivo geral do projeto.
+Os objetivos específicos do **CareSenior**, detalham os resultados esperados para que o sistema atenda ao objetivo geral do projeto.
 
 - Permitir o cadastro de medicamentos associados ao idoso.
 - Permitir o registro dos horários de administração.
