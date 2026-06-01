@@ -4,6 +4,9 @@
 
 `POST /idosos`
 
+## Para acessar a documentação utilize o seguinte passo
+`cd backend -> npm install -> npm run dev -> http://localhost:3001/docs`
+
 ## Técnica Aplicada: Particionamento de Equivalência e Análise de Valor Limite
 
 O endpoint `POST /idosos` permite o cadastro de novos idosos no sistema. A modelagem de testes utiliza Particionamento de Equivalência para os campos de texto e lógicos, e Análise de Valor Limite para os campos de data de nascimento para validar as regras de negócio de idade: **idade mínima de 65 anos para o idoso** e **idade mínima de 18 anos para o responsável**.
