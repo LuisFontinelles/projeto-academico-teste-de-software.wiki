@@ -37,13 +37,6 @@ Considerando a regra de idade mínima de **65 anos** (Data atual de referência:
 | **P7** | Válido | Nome preenchido (1 a 100 caracteres) | Idoso cadastrado com sucesso |
 | **P8** | Inválido — vazio | Campo `responsavelNome` vazio ou ausente | Nome do responsável é obrigatório |
 
-### Partições de Equivalência — Campo: `responsavelDataNascimento`
-
-| Índice | Partição | Descrição | Resultado Esperado |
-| :--- | :--- | :--- | :--- |
-| **P9** | Válido | Formato `YYYY-MM-DD` com idade maior ou igual a 18 anos | Idoso cadastrado com sucesso |
-| **P10** | Inválido — idade insuficiente | Idade do responsável menor que 18 anos | O responsável deve ser maior de idade (mínimo 18 anos) |
-
 ### Análise de Valor Limite — Campo: `responsavelDataNascimento` (Responsável)
 Considerando a regra de idade mínima de **18 anos** para o responsável (Data atual de referência: 2026-06-01):
 * *Nascimento em 2008-06-01 completa 18 anos exatos.*
