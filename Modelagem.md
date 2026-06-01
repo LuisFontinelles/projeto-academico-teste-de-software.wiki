@@ -11,7 +11,7 @@
 | PE1 | POST /medicamentos | `nome` | Luis | [Modelagem-PE1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE1) |
 | PE2 | POST /doses | `administradoPor` | Luis | [Modelagem-PE2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE2) |
 | PE3 | POST /idosos | `nome` | João Victor | [Modelagem-PE3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE3) |
-| PE4 | GET /medicamentos | `nome` | João Victor | [Modelagem-PE4]() |
+| PE4 | GET /medicamentos | `nome` | Moziel | [Modelagem-PE4]() |
 
 ---
 
@@ -19,9 +19,10 @@
 
 | ID | Endpoint / Interface | Campo Testado | Autor | Página |
 |----|---------------------|---------------|-------|--------|
-| BVA1 | POST /doses | `medicamentoId` |  | [Modelagem-BVA1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA1) |
-| BVA2 | POST /medicamentos | `horario` |  | [Modelagem-BVA2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA2) |
-| BVA3 | POST /idosos | `dataNascimento` |  | [Modelagem-BVA3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE3) |
+| BVA1 | POST /doses | `medicamentoId` | Luis | [Modelagem-BVA1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA1) |
+| BVA2 | POST /medicamentos | `horario` | Luis | [Modelagem-BVA2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA2) |
+| BVA3 | POST /idosos | `dataNascimento` | João Victor | [Modelagem-BVA3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE3) |
+| BVA3 | GET /medicamentos/historico | `...` | Moziel | [Modelagem-BVA3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE3) |
 
 ---
 
