@@ -18,7 +18,7 @@ O endpoint `POST /idosos` permite o cadastro de novos idosos no sistema. A model
 | **P2** | Inválido — vazio | Campo `nome` vazio ou ausente | Nome é obrigatório |
 | **P3** | Inválido — muito longo | Nome com mais de 100 caracteres | Nome deve ter no máximo 100 caracteres |
 
-### Análise de Valor Limite — Campo: `dataNascimento` (Idoso)
+### Análise de Valor Limite(BVA3) — Campo: `dataNascimento` (Idoso)
 Considerando a regra de idade mínima de **65 anos** (Data atual de referência: 2026-06-01):
 * *Nascimento em 1961-06-01 completa 65 anos exatos.*
 
