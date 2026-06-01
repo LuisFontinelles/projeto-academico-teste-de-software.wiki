@@ -18,14 +18,6 @@ O endpoint `POST /idosos` permite o cadastro de novos idosos no sistema. A model
 | **P2** | Inválido — vazio | Campo `nome` vazio ou ausente | Nome é obrigatório |
 | **P3** | Inválido — muito longo | Nome com mais de 100 caracteres | Nome deve ter no máximo 100 caracteres |
 
-### Partições de Equivalência — Campo: `dataNascimento` (Idoso)
-
-| Índice | Partição | Descrição | Resultado Esperado |
-| :--- | :--- | :--- | :--- |
-| **P4** | Válido | Formato `YYYY-MM-DD` com idade maior ou igual a 65 anos | Idoso cadastrado com sucesso |
-| **P5** | Inválido — formato errado | Formato diferente de `YYYY-MM-DD` | Data de nascimento inválida |
-| **P6** | Inválido — idade insuficiente | Idade menor que 65 anos | O sistema requer idade mínima de 65 anos para o idoso |
-
 ### Análise de Valor Limite — Campo: `dataNascimento` (Idoso)
 Considerando a regra de idade mínima de **65 anos** (Data atual de referência: 2026-06-01):
 * *Nascimento em 1961-06-01 completa 65 anos exatos.*
