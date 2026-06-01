@@ -21,6 +21,7 @@
 |----|---------------------|---------------|-------|--------|
 | BVA1 | POST /doses | `medicamentoId` |  | [Modelagem-BVA1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA1) |
 | BVA2 | POST /medicamentos | `horario` |  | [Modelagem-BVA2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA2) |
+| BVA3 | POST /idosos | `dataNascimento` |  | [Modelagem-BVA3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE3) |
 
 ---
 
