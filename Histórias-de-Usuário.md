@@ -23,4 +23,3 @@ Usuário responsável por administrar medicamentos e registrar no sistema as aç
 - **HU4:** Como usuário autorizado, quero cadastrar medicamentos e horários, para organizar corretamente a rotina do idoso.
 - **HU5:** Como usuário autorizado, quero editar informações de medicação, para manter os dados atualizados.
 - **HU6:** Como familiar responsável, quero visualizar o histórico de administrações, para acompanhar a regularidade do cuidado.
-- **HU7:**Como cuidador familiar ou responsável pela saúde do idoso, Eu quero cadastrar um medicamento informando o nome, dosagem e o intervalo de horas,Para que o sistema gere uma rotina automatizada e evite esquecimentos ou erros na administração do remédio.
