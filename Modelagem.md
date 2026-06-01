@@ -6,13 +6,12 @@
 
 ## Partição de Equivalência (PE)
 
-## Partição de Equivalência (PE)
-
 | ID | Endpoint / Interface | Campo Testado | Autor | Página |
 |----|---------------------|---------------|-------|--------|
 | PE1 | POST /medicamentos | `nome` | Luis | [Modelagem-PE1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE1) |
 | PE2 | POST /doses | `administradoPor` | Luis | [Modelagem-PE2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE2) |
 | PE3 | POST /idosos | `nome` | João Victor | [Modelagem-PE3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE3) |
+| PE4 | GET /medicamentos | `nome` | João Victor | [Modelagem-PE4]() |
 
 ---
 
