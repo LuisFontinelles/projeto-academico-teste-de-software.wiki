@@ -6,25 +6,25 @@
 
 ## Partição de Equivalência (PE)
 
-| ID | Endpoint / Interface | Campo Testado | Página |
-|----|---------------------|---------------|--------|
-| PE1 | POST /medicamentos | `nome` | [Modelagem-PE1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE1) |
-| PE2 | POST /doses | `administradoPor` | [Modelagem-PE2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE2) |
+| ID | Endpoint / Interface | Campo Testado | Autor | Página |
+|----|---------------------|---------------|-------|--------|
+| PE1 | POST /medicamentos | `nome` |  | [Modelagem-PE1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE1) |
+| PE2 | POST /doses | `administradoPor` |  | [Modelagem-PE2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE2) |
 
 ---
 
 ## Análise de Valor de Borda (BVA)
 
-| ID | Endpoint / Interface | Campo Testado | Página |
-|----|---------------------|---------------|--------|
-| BVA1 | POST /doses | `medicamentoId` | [Modelagem-BVA1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA1) |
-| BVA2 | POST /medicamentos | `horario` | [Modelagem-BVA2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA2) |
+| ID | Endpoint / Interface | Campo Testado | Autor | Página |
+|----|---------------------|---------------|-------|--------|
+| BVA1 | POST /doses | `medicamentoId` |  | [Modelagem-BVA1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA1) |
+| BVA2 | POST /medicamentos | `horario` |  | [Modelagem-BVA2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA2) |
 
 ---
 
 ## Tabela de Decisão (TD)
 
-| ID | Endpoint / Interface | Escopo | Página |
-|----|---------------------|--------|--------|
-| TD1 | POST /medicamentos | Combinações de campos obrigatórios | [Modelagem-TD1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90TD1) |
-| TD2 | POST /doses | Combinações de campos obrigatórios | [Modelagem-TD2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90TD2) |
+| ID | Endpoint / Interface | Escopo | Autor | Página |
+|----|---------------------|--------|-------|--------|
+| TD1 | POST /medicamentos | Combinações de campos obrigatórios |  | [Modelagem-TD1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90TD1) |
+| TD2 | POST /doses | Combinações de campos obrigatórios |  | [Modelagem-TD2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90TD2) |
