@@ -8,8 +8,8 @@
 
 | ID | Endpoint / Interface | Campo Testado | Autor | Página |
 |----|---------------------|---------------|-------|--------|
-| PE1 | POST /medicamentos | `nome` |  | [Modelagem-PE1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE1) |
-| PE2 | POST /doses | `administradoPor` |  | [Modelagem-PE2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE2) |
+| PE1 | POST /medicamentos | `nome` | Luis | [Modelagem-PE1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE1) |
+| PE2 | POST /doses | `administradoPor` | Luis | [Modelagem-PE2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE2) |
 
 ---
 
