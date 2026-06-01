@@ -21,7 +21,7 @@
 |----|---------------------|---------------|-------|--------|
 | BVA1 | POST /doses | `medicamentoId` | Luis | [Modelagem-BVA1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA1) |
 | BVA2 | POST /medicamentos | `horario` | Luis | [Modelagem-BVA2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90BVA2) |
-| BVA3 | POST /idosos | `dataNascimento` | João Victor | [Modelagem-API-3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90API%E2%80%903) |
+| BVA3 | POST /idosos | `dataNascimento, responsavelDataNascimento` | João Victor | [Modelagem-API-3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90API%E2%80%903) |
 | BVA3 | GET /medicamentos/historico | `...` | Moziel | [Modelagem-BVA3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE3) |
 
 ---
