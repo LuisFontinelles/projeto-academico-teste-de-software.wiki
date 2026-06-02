@@ -1,7 +1,7 @@
-# Teste de Interface 2 — Modelagem
+# Teste de Interface 5 — Modelagem
 
 ## Interface
-Tela de Painel de Alertas / Dashboard (`/dashboard` ou `/medicamentos/pendentes`)
+Tela de Painel de Alertas (`/medicamentos/pendentes`)
 
 ## Técnica Aplicada: Tabela de Decisão
 A tela de monitoramento de pendências renderiza alertas visuais baseada na combinação de três condições lógicas do sistema: se o horário atual ultrapassou o planejado, se a medicação já foi administrada e se o idoso possui dependências registradas. A tabela de decisão cobre o comportamento esperado da interface para cada combinação.
