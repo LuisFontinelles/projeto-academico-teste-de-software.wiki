@@ -7,7 +7,7 @@
 | **ID** | PE5 |
 | **Técnica** | Análise de Valor Limite (AVL) / Tabela de Decisão |
 | **Endpoint** | GET /api/medicamentos/pendentes |
-| **Responsável** | Moziel / João Victor |
+| **Responsável** | Moziel |
 
 ## Objetivo
 Verificar se o mecanismo de varredura do sistema identifica corretamente medicamentos com horários de administração atrasados (limiar de tempo ultrapassado), gerando alertas ativos, enquanto mantém ocultos os remédios cuja janela de consumo ainda não venceu.
