@@ -11,7 +11,7 @@
 | PE1 | POST /medicamentos | `nome` | Luis | [Modelagem-PE1](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE1) |
 | PE2 | POST /doses | `administradoPor` | Luis | [Modelagem-PE2](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE2) |
 | PE3 | GET /idosos | `nome` | João Victor | [Modelagem-API-3](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90API%E2%80%903) |
-| PE4 | GET /medicamentos | `nome` | Moziel | [Modelagem-PE4]() |
+| PE4 | GET /medicamentos | `nome` | Moziel | [Modelagem-PE4](https://github.com/LuisFontinelles/projeto-academico-teste-de-software/wiki/Modelagem%E2%80%90PE4) |
 
 ---
 
